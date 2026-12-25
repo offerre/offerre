@@ -8,14 +8,14 @@
 <!--START_SECTION:waka-->
 
 ```txt
-From: 15 August 2021 - To: 23 December 2026
+From: 15 August 2021 - To: 24 December 2026
 
-Total Time: 1,394 hrs 11 mins
+Total Time: 1,396 hrs 15 mins
 
-Dart              1,143 hrs 6 mins      ▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒░░░░░   81.99 %
-JSON              93 hrs 1 min          ▒▒░░░░░░░░░░░░░░░░░░░░░░░   06.67 %
-Go                65 hrs 3 mins         ▒░░░░░░░░░░░░░░░░░░░░░░░░   04.67 %
-Kotlin            20 hrs 42 mins        ░░░░░░░░░░░░░░░░░░░░░░░░░   01.49 %
+Dart              1,143 hrs 6 mins      ▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒░░░░░   81.87 %
+JSON              93 hrs 1 min          ▒▒░░░░░░░░░░░░░░░░░░░░░░░   06.66 %
+Go                65 hrs 3 mins         ▒░░░░░░░░░░░░░░░░░░░░░░░░   04.66 %
+Kotlin            22 hrs 40 mins        ░░░░░░░░░░░░░░░░░░░░░░░░░   01.62 %
 YAML              14 hrs 28 mins        ░░░░░░░░░░░░░░░░░░░░░░░░░   01.04 %
 ```
 
